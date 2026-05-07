@@ -1,0 +1,41 @@
+# ============================================================
+# Bilal Job Searching Robot — .gitignore
+# ============================================================
+
+# Secrets — NEVER commit these
+.env
+*.env.local
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Build output
+dist/
+build/
+.next/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+*.egg-info/
+.pytest_cache/
+chromedriver*
+geckodriver*
